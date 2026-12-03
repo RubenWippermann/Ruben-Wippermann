@@ -6,7 +6,7 @@
 /* ---------------------------------------------------------- Hero mit Foto */
 .hero__portrait--photo {
   aspect-ratio: 4 / 5;
-  border-radius: 18px;
+  border-radius: var(--radius);
   overflow: hidden;
   border: 1px solid rgba(255,255,255,.25);
   background: var(--blue-800);
@@ -36,9 +36,9 @@
 .company__img { background: var(--surface-2); overflow: hidden; }
 .company__img img { width: 100%; height: 100%; object-fit: cover; }
 .company__body { padding: 20px 22px; }
-.company__body h3, .company__body h2 { margin: 0 0 4px; font-size: 1.12rem; }
-.company__kicker { font-size: .74rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--primary); }
-.company__body p { margin: 8px 0 0; color: var(--muted); font-size: .93rem; }
+.company__body h3, .company__body h2 { margin: 0 0 4px; font-size: var(--fs-lead); }
+.company__kicker { font-size: var(--fs-klein); font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--primary); }
+.company__body p { margin: 8px 0 0; color: var(--muted); font-size: var(--fs-text); }
 
 /* ------------------------------------------------------------------ Angebot */
 .offer {
@@ -51,7 +51,7 @@
 .offer__media img { width: 100%; height: 100%; object-fit: cover; }
 .offer__body { padding: 32px; }
 .offer__list { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 10px; }
-.offer__list li { display: flex; gap: 10px; align-items: flex-start; color: var(--ink-soft); font-size: .96rem; }
+.offer__list li { display: flex; gap: 10px; align-items: flex-start; color: var(--ink-soft); font-size: var(--fs-base); }
 .offer__list svg { flex: 0 0 auto; width: 20px; height: 20px; color: var(--primary); margin-top: 2px; }
 
 /* ------------------------------------------------------------------- Divider */
@@ -75,10 +75,10 @@
     linear-gradient(160deg, var(--blue-800), var(--blue-600));
   color: #eaf1fc; padding: 64px 0 56px;
 }
-.subhero__crumb { font-size: .82rem; color: #a9c8fb; margin-bottom: 12px; }
+.subhero__crumb { font-size: var(--fs-klein); color: #a9c8fb; margin-bottom: 12px; }
 .subhero__crumb a { color: #cfe0fb; }
 .subhero h1 { color:#fff; font-size: clamp(1.9rem,4vw,2.9rem); line-height:1.08; margin:0 0 14px; letter-spacing:-.02em; }
-.subhero p { color:#cfe0fb; font-size:1.1rem; max-width:54ch; margin:0; }
+.subhero p { color:#cfe0fb; font-size:var(--fs-base); max-width:54ch; margin:0; }
 .subhero .politik-eyebrow { color:#dbe8ff; margin-bottom:14px; }
 
 /* Textkarte ohne Bild (z. B. Euroblood ohne Foto) */
@@ -236,7 +236,7 @@ h1,h2,.hero h1,.subhero h1{ -webkit-hyphens:manual; hyphens:manual; overflow-wra
     background:rgba(255,255,255,.96); -webkit-backdrop-filter:blur(10px); backdrop-filter:blur(10px);
     border-top:1px solid var(--line); box-shadow:0 -8px 22px -14px rgba(20,45,80,.5);
   }
-  .cta-bar__txt{ font-weight:600; color:var(--ink); font-size:.92rem; }
+  .cta-bar__txt{ font-weight:600; color:var(--ink); font-size:var(--fs-text); }
   .cta-bar__btn{ background:var(--primary); color:#fff; font-weight:700; padding:11px 18px; border-radius:999px; white-space:nowrap; box-shadow:var(--shadow); }
   .cta-bar__btn:hover{ background:var(--primary-strong); }
   body.has-cta-bar{ padding-bottom:70px; }
@@ -278,10 +278,10 @@ h1,h2,.hero h1,.subhero h1{ -webkit-hyphens:manual; hyphens:manual; overflow-wra
 
 /* ---- Shop-Einbettung (PePa): Platzhalter bis zur Auslieferung ---- */
 #pepa-shop{ min-height:240px; }
-.shop-placeholder{ color:var(--muted); background:var(--surface-2); border:1px dashed var(--line); border-radius:var(--radius); padding:44px 22px; text-align:center; margin:0; font-size:.95rem; }
+.shop-placeholder{ color:var(--muted); background:var(--surface-2); border:1px dashed var(--line); border-radius:var(--radius); padding:44px 22px; text-align:center; margin:0; font-size:var(--fs-base); }
 
 /* ---- Datenschutz-Einwilligung unter Formularen ---- */
-.form__consent{ display:flex; gap:10px; align-items:flex-start; font-size:.86rem; color:var(--ink-soft); line-height:1.45; margin-top:4px; }
+.form__consent{ display:flex; gap:10px; align-items:flex-start; font-size:var(--fs-text); color:var(--ink-soft); line-height:1.45; margin-top:4px; }
 .form__consent input{ margin-top:3px; flex:0 0 auto; width:16px; height:16px; accent-color:var(--primary); }
 
 /* ---- Hochformat-Bild (Rathaus): ganzes Gebäude zeigen, kein Beschnitt ---- */
@@ -300,14 +300,14 @@ html { scroll-padding-top: 88px; }
 
 /* Zugängliche, sichtbare Fokus-States (Tastaturbedienung) */
 a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, .btn:focus-visible {
-  outline: 3px solid rgba(31,111,192,.45); outline-offset: 2px; border-radius: 8px;
+  outline: 3px solid rgba(31,111,192,.45); outline-offset: 2px; border-radius: var(--r-s);
 }
 
 /* Skip-Link: unsichtbar bis Tab-Fokus, überspringt die Navigation */
 .skip-link {
   position: absolute; left: 12px; top: -60px; z-index: 1000;
   background: var(--primary); color: #fff; padding: 10px 18px;
-  border-radius: 8px; font-weight: 650; text-decoration: none;
+  border-radius: var(--r-s); font-weight: 650; text-decoration: none;
   transition: top .15s ease;
 }
 .skip-link:focus { top: 12px; }
@@ -335,7 +335,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 @media (min-width: 901px){
   .hero__inner { padding: 104px clamp(22px, 4.5vw, 48px) 108px; }
   .hero h1 { font-size: clamp(2.4rem, 5.2vw, 3.8rem); }
-  .hero__lead { font-size: 1.2rem; }
+  .hero__lead { font-size: var(--fs-lead); }
 }
 .hero__card { transition: transform .25s ease, box-shadow .25s ease; }
 .hero__card:hover { transform: translateY(-3px); }
@@ -344,9 +344,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .trust { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--surface); }
 .trust__row { display: flex; flex-wrap: wrap; gap: 14px 30px; align-items: center; justify-content: center;
   padding: 20px 22px; max-width: var(--maxw); margin: 0 auto; }
-.trust__item { display: inline-flex; align-items: center; gap: 9px; font-size: .92rem; font-weight: 600; color: var(--ink-soft); }
+.trust__item { display: inline-flex; align-items: center; gap: 9px; font-size: var(--fs-text); font-weight: 600; color: var(--ink-soft); }
 .trust__item svg { width: 18px; height: 18px; color: var(--primary); flex: 0 0 auto; }
-@media (max-width: 640px){ .trust__item { font-size: .84rem; } .trust__row { gap: 12px 18px; } }
+@media (max-width: 640px){ .trust__item { font-size: var(--fs-text); } .trust__row { gap: 12px 18px; } }
 
 /* Firmenlogos: dezente Graustufe, Farbe beim Hover (premium) */
 .clogo { filter: saturate(.9); opacity: .96; }
@@ -363,7 +363,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .contact__method--muted { background: transparent; }
 
 /* FAQ-Sektion Startseite */
-.faq h3 { margin: 28px 0 8px; font-size: 1.15rem; }
+.faq h3 { margin: 28px 0 8px; font-size: var(--fs-lead); }
 .faq h3:first-child { margin-top: 0; }
 .faq p { margin: 0; max-width: 64ch; }
 
