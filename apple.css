@@ -675,7 +675,7 @@ section p a:not(.btn):not(.more), section li a:not(.btn):not(.more), .legal a, .
 .site { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(20px, 3vw, 28px); display: flex; flex-direction: column; gap: 14px; }
 .site h3 { margin: 0; font-size: 1.15rem; }
 .site .clogo { height: 44px; width: auto; max-width: 180px; object-fit: contain; object-position: left center; }
-.site ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.site ul { list-style: none; margin: auto 0 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
 .site li a { display: flex; flex-direction: column; justify-content: center; min-height: 44px; padding: 8px 12px; border-radius: 12px; border: 1px solid var(--line); text-decoration: none; color: inherit; }
 .site li a strong { color: var(--primary); overflow-wrap: anywhere; }
 .site li a span { color: var(--ink-soft); font-size: .92rem; }
