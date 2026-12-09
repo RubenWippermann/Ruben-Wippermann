@@ -681,3 +681,4 @@ section p a:not(.btn):not(.more), section li a:not(.btn):not(.more), .legal a, .
 .site li a span { color: var(--ink-soft); font-size: .92rem; }
 .site li a:hover { border-color: var(--primary); }
 .site li a:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+.footer__ki { font-size: .75rem !important; }
