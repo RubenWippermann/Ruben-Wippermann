@@ -75,6 +75,20 @@
     el.style.setProperty("--reveal-delay", Math.min(n, 5) * 60 + "ms");
     io.observe(el);
   });
+  /* Zweites Netz (11.12.): Auf dem iPhone blieb "Ueber mich" unsichtbar, weil der Beobachter nicht ausloeste.
+     Darum zusaetzlich per Scroll/Lage pruefen und nach 2,5 s alles Sichtbare oder bereits Passierte einblenden. */
+  function manuell() {
+    var h = window.innerHeight || document.documentElement.clientHeight;
+    items.forEach(function (el) {
+      if (el.classList.contains("is-in")) return;
+      var r = el.getBoundingClientRect();
+      if (r.top < h * 0.95) { el.classList.add("is-in"); zaehleHoch(el); io.unobserve(el); }
+    });
+  }
+  ["scroll", "resize", "orientationchange", "pageshow", "hashchange"].forEach(function (ev) {
+    window.addEventListener(ev, manuell, { passive: true });
+  });
+  [300, 1200, 2500].forEach(function (ms) { setTimeout(manuell, ms); });
   /* Sicherheitsnetz: liefert der Browser keine Beobachtungen, sofort alles zeigen. */
   setTimeout(function () {
     if (fired) return;
