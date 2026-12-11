@@ -790,3 +790,5 @@ section p a:not(.btn):not(.more), section li a:not(.btn):not(.more), .legal a, .
 /* Fachbeiträge */
 .artikel p { line-height: 1.7; margin: 0 0 1em; }
 .artikel__liste li { margin-bottom: 18px; }
+
+.hero__zitat{margin:18px 0 6px;max-width:34rem;padding-left:14px;border-left:3px solid currentColor}.hero__zitat blockquote{margin:0}.hero__zitat p{margin:0;font-size:1.1rem;line-height:1.4;font-weight:600}.hero__zitat figcaption{margin-top:6px;font-size:.9rem;opacity:.85}
