@@ -792,3 +792,12 @@ section p a:not(.btn):not(.more), section li a:not(.btn):not(.more), .legal a, .
 .artikel__liste li { margin-bottom: 18px; }
 
 .hero__zitat{margin:18px 0 6px;max-width:34rem;padding-left:14px;border-left:3px solid currentColor}.hero__zitat blockquote{margin:0}.hero__zitat p{margin:0;font-size:1.1rem;line-height:1.4;font-weight:600}.hero__zitat figcaption{margin-top:6px;font-size:.9rem;opacity:.85}
+
+/* Portrait mit Zitat (Über Ruben) */
+.portrait-zitat { margin: 0; display: grid; grid-template-columns: 1.1fr .9fr; gap: 32px; align-items: center; }
+.portrait-zitat img { display: block; width: 100%; height: auto; border-radius: 22px; }
+.portrait-zitat blockquote { margin: 0 0 14px; padding-left: 16px; border-left: 3px solid var(--primary); }
+.portrait-zitat blockquote p { margin: 0; font-size: clamp(1.4rem, 2.6vw, 2rem); line-height: 1.25; font-weight: 600; letter-spacing: -.02em; }
+.portrait-zitat__quelle { display: block; font-weight: 600; }
+.portrait-zitat__ki { display: block; margin-top: 4px; font-size: .8rem; color: var(--muted); }
+@media (max-width: 780px) { .portrait-zitat { grid-template-columns: 1fr; gap: 18px; } }
