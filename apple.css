@@ -705,3 +705,48 @@ section p a:not(.btn):not(.more), section li a:not(.btn):not(.more), .legal a, .
  .hero__content{order:1;align-self:center;padding:56px clamp(24px,4vw,64px) !important;max-width:none;margin:0}
  .hero--media h1{font-size:clamp(2.6rem,5vw,4.5rem) !important}
 }
+/* ===== Illustrationen und Film (ein Stil, Akzent #0b63a9) ===== */
+.illu { background: #eaf2fb; border-radius: 18px; aspect-ratio: 4 / 3; overflow: hidden; display: grid; place-items: center; }
+.illu img { width: 92%; height: 92%; object-fit: contain; transition: transform .45s cubic-bezier(.2,.7,.2,1); }
+.company:hover .illu img, .offer-card:hover .illu img { transform: scale(1.035); }
+.company .illu { margin: 14px 14px 0; }
+.company--lead { flex-direction: column; justify-content: center; align-items: stretch !important; gap: 12px; }
+.company--lead .illu { margin: 0; }
+.offer-card .illu { margin-bottom: 18px; }
+.offer-card .offer-card__no { margin-bottom: 0; }
+.offer-card--lead { justify-content: flex-start; }
+.film { text-align: center; }
+.film__head { max-width: 760px; margin: 0 auto 32px; }
+.film__head h2 { font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.08; letter-spacing: -0.02em; margin: 0 0 12px; }
+.film__head p { color: var(--muted); font-size: 1.2rem; margin: 0; }
+.film__stage { position: relative; margin: 0; }
+.film__video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: #fff; border-radius: 24px; border: 1px solid var(--line); }
+.film__toggle { position: absolute; right: 14px; bottom: 42px; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 0; background: rgba(11,31,58,.82); color: #fff; font: inherit; font-size: .9rem; cursor: pointer; }
+.film figcaption { margin-top: 10px; font-size: .8rem; color: var(--muted); }
+.panorama { margin: 48px 0 0; }
+.panorama img { display: block; width: 100%; height: auto; }
+.subhero--illu .container { display: grid; grid-template-columns: 1.15fr .85fr; gap: 40px; align-items: center; }
+.subhero--illu .illu { width: 100%; animation: illu-in .6s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes illu-in { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@media (max-width: 780px) { .subhero--illu .container { grid-template-columns: 1fr; gap: 20px; } .film__video { border-radius: 16px; } .film__toggle { bottom: 36px; right: 8px; } }
+@media (prefers-reduced-motion: reduce) { .subhero--illu .illu { animation: none; } .illu img { transition: none; } .company:hover .illu img, .offer-card:hover .illu img { transform: none; } }
+/* Leitkarte quer über die Breite, darunter drei Karten */
+@media (min-width: 801px) {
+  .company-grid:has(.company--lead) { grid-template-columns: repeat(3, 1fr) !important; }
+  .company-grid .company--lead { grid-row: auto; grid-column: 1 / -1; flex-direction: row; align-items: center !important; gap: 32px; padding: 28px !important; }
+  .company-grid .company--lead > .illu, .company-grid .company--lead > .company__body { flex: 1 1 0; }
+  .company-grid .company--lead > .illu { aspect-ratio: 4 / 3; min-height: 0; }
+}
+
+/* ---------- Webseiten-Liste (Unternehmen) ---------- */
+.sites { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 20px; }
+.site { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(20px, 3vw, 28px); display: flex; flex-direction: column; gap: 14px; }
+.site h3 { margin: 0; font-size: 1.15rem; }
+.site .clogo { height: 44px; width: auto; max-width: 180px; object-fit: contain; object-position: left center; }
+.site ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.site li a { display: flex; flex-direction: column; justify-content: center; min-height: 44px; padding: 8px 12px; border-radius: 12px; border: 1px solid var(--line); text-decoration: none; color: inherit; }
+.site li a strong { color: var(--primary); overflow-wrap: anywhere; }
+.site li a span { color: var(--ink-soft); font-size: .92rem; }
+.site li a:hover { border-color: var(--primary); }
+.site li a:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; }
+

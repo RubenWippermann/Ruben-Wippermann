@@ -17,6 +17,27 @@
     }
   }
 
+  /* Illustrationsfilm: lädt erst in Sichtweite; nicht bei reduzierter Bewegung oder Datensparen. */
+  var film = document.querySelector(".film__video");
+  var knopf = document.querySelector(".film__toggle");
+  var sparen = navigator.connection && navigator.connection.saveData;
+  if (film && knopf && !reduce && !sparen && "IntersectionObserver" in window) {
+    var angehalten = false;
+    knopf.hidden = false;
+    knopf.addEventListener("click", function () {
+      angehalten = !film.paused;
+      if (angehalten) film.pause(); else film.play();
+      knopf.textContent = angehalten ? "Abspielen" : "Anhalten";
+    });
+    new IntersectionObserver(function (e) {
+      if (e[0].isIntersecting) {
+        if (!film.src) film.src = film.getAttribute("data-src");
+        if (!angehalten) { var p = film.play(); if (p && p.catch) p.catch(function () {}); }
+      } else film.pause();
+    }, { threshold: 0.3 }).observe(film);
+  }
+
+
   if (reduce || !("IntersectionObserver" in window)) return;
 
   var sel = ".section__head, .split, .timeline__item, .company, .stat, .offer-card, .card, .faq, .cta, .trust__row";
