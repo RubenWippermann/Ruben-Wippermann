@@ -352,12 +352,6 @@ section p a:not(.btn):not(.more), section li a:not(.btn):not(.more), .legal a, .
   background: #0b0b0d !important;
   color: #fff !important;
 }
-.hero__media { position: absolute; inset: 0; }
-.hero__poster, .hero__video {
-  position: absolute; inset: 0; width: 100%; height: 100%;
-  object-fit: cover; object-position: 50% 30%;
-  border-radius: 0 !important;
-}
 .hero__video { opacity: 0; transition: opacity 400ms ease; }
 .hero__video.is-playing { opacity: 1; }
 .hero--media::before {            /* ruhige, flächige Abdunklung für Lesbarkeit (kein Verlaufs-Blob) */
@@ -380,7 +374,6 @@ section p a:not(.btn):not(.more), section li a:not(.btn):not(.more), .legal a, .
 @media (prefers-reduced-motion: reduce) { .hero__video { display: none; } }
 @media (max-width: 640px) {
   .hero--media { min-height: 560px; }
-  .hero__poster, .hero__video { object-position: 62% 30%; }
   .hero--media h1 { font-size: clamp(2rem, 10vw, 3rem) !important; overflow-wrap: normal; }
 }
 
@@ -598,7 +591,6 @@ section p a:not(.btn):not(.more), section li a:not(.btn):not(.more), .legal a, .
 .nav__links a { white-space: nowrap; }
 
 /* Kennzeichnung "KI-bearbeitet" im Hero: liegt ueber der Abdunklung (z-index 2), Weiss auf mind. 72 % Schwarz = Kontrast >= 7:1, hell und dunkel */
-.hero__ki { position: absolute; right: 12px; bottom: 10px; z-index: 2; font-size: var(--fs-klein); line-height: 1.4; color: #fff; background: rgba(0, 0, 0, 0.72); padding: 2px 10px; border-radius: 999px; }
 
 /* Press-Rueckmeldung: Karte gibt kurz nach, solange ihr Link gedrueckt wird (nur transform, ohne reduzierte Bewegung) */
 @media (prefers-reduced-motion: no-preference) {
@@ -688,7 +680,7 @@ section p a:not(.btn):not(.more), section li a:not(.btn):not(.more), .legal a, .
 .hero__mehr{margin:0 0 24px;color:rgba(255,255,255,.92)}.hero__mehr summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}.hero__mehr p{max-width:30em;margin:8px 0 0}
 @media (max-width:700px){
  .hero--media{display:block;min-height:0;background:#0b1a3a !important}
- .hero--media::before,.hero--media .hero__media{display:none}
+ .hero--media::before{display:none}
  .hero__foto{display:block;position:relative;margin:0;aspect-ratio:4/5;overflow:hidden}
  .hero__foto img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;display:block}
  .hero__foto figcaption{position:absolute;right:12px;bottom:10px;font-size:var(--fs-klein);color:#fff;background:rgba(0,0,0,.6);padding:2px 10px;border-radius:999px}
@@ -698,7 +690,7 @@ section p a:not(.btn):not(.more), section li a:not(.btn):not(.more), .legal a, .
 }
 @media (min-width:701px){
  .hero--media{display:grid;grid-template-columns:1.1fr .9fr;align-items:stretch;min-height:clamp(520px,70vh,700px);background:#0b1a3a !important}
- .hero--media::before,.hero--media .hero__media{display:none}
+ .hero--media::before{display:none}
  .hero__foto{display:block;position:relative;order:2;margin:0;overflow:hidden}
  .hero__foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 15%}
  .hero__foto figcaption{position:absolute;right:12px;bottom:10px;font-size:var(--fs-klein);color:#fff;background:rgba(0,0,0,.6);padding:2px 10px;border-radius:999px}
