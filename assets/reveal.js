@@ -23,20 +23,21 @@
   var sparen = navigator.connection && navigator.connection.saveData;
   if (film && knopf && !reduce && !sparen && "IntersectionObserver" in window) {
     var angehalten = false;
+    film.muted = true; film.defaultMuted = true; film.setAttribute("muted", ""); film.setAttribute("autoplay", ""); film.setAttribute("playsinline", "");
     knopf.hidden = false;
-    knopf.addEventListener("click", function () {
-      angehalten = !film.paused;
-      if (angehalten) film.pause(); else film.play();
-      knopf.textContent = angehalten ? "Abspielen" : "Anhalten";
-    });
+    var zeige = function () { var laeuft = !film.paused; knopf.setAttribute("data-zustand", laeuft ? "laeuft" : "pause"); knopf.setAttribute("aria-label", laeuft ? "Video anhalten" : "Video abspielen"); knopf.textContent = laeuft ? "Anhalten" : "Abspielen"; };
+    var spiele = function () { var p = film.play(); if (p && p.then) p.then(zeige, zeige); else zeige(); };
+    film.addEventListener("play", zeige); film.addEventListener("pause", zeige);
+    knopf.addEventListener("click", function () { angehalten = !film.paused; if (angehalten) film.pause(); else spiele(); });
+    film.addEventListener("click", function () { if (film.paused) { angehalten = false; spiele(); } });
     new IntersectionObserver(function (e) {
       if (e[0].isIntersecting) {
-        if (!film.src) film.src = film.getAttribute("data-src");
-        if (!angehalten) { var p = film.play(); if (p && p.catch) p.catch(function () {}); }
+        if (!film.src) { film.src = film.getAttribute("data-src"); film.load(); }
+        if (!angehalten) spiele();
       } else film.pause();
     }, { threshold: 0.3 }).observe(film);
+    zeige();
   }
-
 
   if (reduce || !("IntersectionObserver" in window)) return;
 

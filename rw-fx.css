@@ -1618,3 +1618,14 @@ html.lenis, html.lenis body { height: auto; }
 .lenis:not(.lenis-autoToggle).lenis-stopped { overflow: clip; }
 .lenis [data-lenis-prevent] { overscroll-behavior: contain; }
 .lenis.lenis-smooth iframe { pointer-events: none; }
+
+/* 16.12. Ruben: Knöpfe zu groß – Leiste und Film-Knopf kompakter (Tippfläche bleibt 44 px) */
+@media (max-width: 820px){
+  .cta-bar{ padding:6px 14px calc(6px + env(safe-area-inset-bottom,0px)) !important; gap:10px; }
+  .cta-bar__txt{ font-size:.85rem !important; line-height:1.25; }
+  .cta-bar__btn{ font-size:.9rem !important; padding:0 16px !important; min-height:44px; font-weight:600 !important; }
+  body.has-cta-bar{ padding-bottom:62px; }
+}
+.film__toggle{ width:44px; height:44px; min-height:44px; padding:0 !important; right:10px !important; bottom:10px !important; font-size:0 !important; display:inline-flex; align-items:center; justify-content:center; background:rgba(11,31,58,.6) !important; }
+.film__toggle::before{ content:"❚❚"; font-size:13px; letter-spacing:-1px; color:#fff; }
+.film__toggle[data-zustand="pause"]::before{ content:"▶"; font-size:15px; letter-spacing:0; }
