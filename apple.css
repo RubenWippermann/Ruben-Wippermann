@@ -698,7 +698,7 @@ section p a:not(.btn):not(.more), section li a:not(.btn):not(.more), .legal a, .
  .hero--media h1{font-size:clamp(2.6rem,5vw,4.5rem) !important}
 }
 /* ===== Illustrationen und Film (ein Stil, Akzent #0b63a9) ===== */
-.illu { background: #eaf2fb; border-radius: 18px; aspect-ratio: 4 / 3; overflow: hidden; display: grid; place-items: center; }
+.illu { background: #fff; border-radius: 0; aspect-ratio: 4 / 3; overflow: hidden; display: grid; place-items: center; }
 .illu img { width: 92%; height: 92%; object-fit: contain; transition: transform .45s cubic-bezier(.2,.7,.2,1); }
 .company:hover .illu img, .offer-card:hover .illu img { transform: scale(1.035); }
 .company .illu { margin: 14px 14px 0; }
@@ -712,7 +712,7 @@ section p a:not(.btn):not(.more), section li a:not(.btn):not(.more), .legal a, .
 .film__head h2 { font-size: clamp(2rem, 5vw, 3.5rem); line-height: 1.08; letter-spacing: -0.02em; margin: 0 0 12px; }
 .film__head p { color: var(--muted); font-size: 1.2rem; margin: 0; }
 .film__stage { position: relative; margin: 0; }
-.film__video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: #fff; border-radius: 24px; border: 1px solid var(--line); }
+.film__video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: #fff; border-radius: 0; border: 0; }
 .film__toggle { position: absolute; right: 14px; bottom: 42px; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 0; background: rgba(11,31,58,.82); color: #fff; font: inherit; font-size: .9rem; cursor: pointer; }
 .film figcaption { margin-top: 10px; font-size: .8rem; color: var(--muted); }
 .panorama { margin: 48px 0 0; }
@@ -720,7 +720,7 @@ section p a:not(.btn):not(.more), section li a:not(.btn):not(.more), .legal a, .
 .subhero--illu .container { display: grid; grid-template-columns: 1.15fr .85fr; gap: 40px; align-items: center; }
 .subhero--illu .illu { width: 100%; animation: illu-in .6s cubic-bezier(.2,.7,.2,1) both; }
 @keyframes illu-in { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
-@media (max-width: 780px) { .subhero--illu .container { grid-template-columns: 1fr; gap: 20px; } .film__video { border-radius: 16px; } .film__toggle { bottom: 36px; right: 8px; } }
+@media (max-width: 780px) { .subhero--illu .container { grid-template-columns: 1fr; gap: 20px; } .film__toggle { bottom: 36px; right: 8px; } }
 @media (prefers-reduced-motion: reduce) { .subhero--illu .illu { animation: none; } .illu img { transition: none; } .company:hover .illu img, .offer-card:hover .illu img { transform: none; } }
 /* Leitkarte quer über die Breite, darunter drei Karten */
 @media (min-width: 801px) {
