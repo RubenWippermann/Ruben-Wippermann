@@ -32,7 +32,7 @@
     film.addEventListener("click", function () { if (film.paused) { angehalten = false; spiele(); } });
     new IntersectionObserver(function (e) {
       if (e[0].isIntersecting) {
-        if (!film.src) { film.src = film.getAttribute("data-src"); film.load(); }
+        if (!film.src) { var webm = film.getAttribute("data-src-webm"); film.src = webm && film.canPlayType('video/webm; codecs="vp9"') ? webm : film.getAttribute("data-src"); film.load(); }
         if (!angehalten) spiele();
       } else film.pause();
     }, { threshold: 0.3 }).observe(film);
