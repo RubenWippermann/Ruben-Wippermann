@@ -1,0 +1,1 @@
+document.addEventListener('keydown',function(e){if(e.key!=='Escape')return;var m=document.getElementById('menu');if(!m||!m.classList.contains('is-open'))return;m.classList.remove('is-open');var t=document.querySelector('.nav__toggle');if(t){t.setAttribute('aria-expanded','false');t.focus();}});
