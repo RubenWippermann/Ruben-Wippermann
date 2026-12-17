@@ -1629,3 +1629,8 @@ html.lenis, html.lenis body { height: auto; }
 .film__toggle{ width:44px; height:44px; min-height:44px; padding:0 !important; right:10px !important; bottom:10px !important; font-size:0 !important; display:inline-flex; align-items:center; justify-content:center; background:rgba(11,31,58,.6) !important; }
 .film__toggle::before{ content:"❚❚"; font-size:13px; letter-spacing:-1px; color:#fff; }
 .film__toggle[data-zustand="pause"]::before{ content:"▶"; font-size:15px; letter-spacing:0; }
+
+/* Agentur-Look 18.12. (T-1351): ein Radius, keine Verlaeufe, hoechstens eine dezente Schattenstufe */
+:root:root:root{--radius:12px;--radius-lg:12px;--r-s:8px}
+:root .fx-progress,:root .section__head h2::after{background:var(--primary,#0b63a9);box-shadow:none}
+:root .card:hover,:root .company:hover,:root .seite__link:hover,:root .seite__link:focus-visible{box-shadow:none !important}

@@ -793,3 +793,8 @@ section p a:not(.btn):not(.more), section li a:not(.btn):not(.more), .legal a, .
 .portrait-zitat__quelle { display: block; font-weight: 600; }
 .portrait-zitat__ki { display: block; margin-top: 4px; font-size: .8rem; color: var(--muted); }
 @media (max-width: 780px) { .portrait-zitat { grid-template-columns: 1fr; gap: 18px; } }
+
+/* Agentur-Look 18.12. (T-1351): ein Radius, keine Verlaeufe, hoechstens eine dezente Schattenstufe */
+:root:root:root{--radius:12px;--radius-lg:12px;--r-s:8px}
+:root .fx-progress,:root .section__head h2::after{background:var(--primary,#0b63a9);box-shadow:none}
+:root .card:hover,:root .company:hover,:root .seite__link:hover,:root .seite__link:focus-visible{box-shadow:none !important}
