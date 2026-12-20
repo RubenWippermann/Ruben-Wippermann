@@ -2,7 +2,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-const R = new URL('..', import.meta.url).pathname;
+import { fileURLToPath } from 'node:url';
+const R = fileURLToPath(new URL('..', import.meta.url));
 test('medizinnahe Seiten tragen den Medizin-Hinweis', () => {
   for (const f of ['fachbeitrag-hemmschwelle.html', 'ratgeber.html', 'fachbeitrag-schulen-kitas.html']) {
     const h = readFileSync(R + f, 'utf8');
