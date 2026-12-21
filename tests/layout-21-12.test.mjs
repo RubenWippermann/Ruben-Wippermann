@@ -24,3 +24,13 @@ test('/unternehmen: Linkbeschreibung kurz (höchstens 40 Zeichen)', () => {
   for (const m of lies('unternehmen.html').matchAll(/<li><a [^>]*><strong>[^<]*<\/strong><span>([^<]*)<\/span>/g))
     assert.ok(m[1].length <= 40, m[1]);
 });
+test('/unternehmen: jedes Firmenlogo nur einmal (Logo-Leiste/Karten)', () => {
+  const bilder = [...lies('unternehmen.html').matchAll(/<img class="clogo"[^>]*src="([^"]+)"/g)].map(m => m[1]);
+  assert.ok(bilder.length >= 3);
+  assert.deepEqual(bilder.filter((b, i) => bilder.indexOf(b) !== i), []);
+});
+test('Link "Gründung und Anerkennung" kurz genug für eine Zeile mobil (<= 28 Zeichen)', () => {
+  for (const f of ['index.html', 'beratung.html'])
+    for (const m of lies(f).matchAll(/<a class="more" href="gruendung\.html">([^<]*)<\/a>/g))
+      assert.ok(m[1].length <= 28, f + ': ' + m[1]);
+});
