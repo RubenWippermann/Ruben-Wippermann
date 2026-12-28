@@ -108,6 +108,7 @@
 .kal-agnr { width: 40px; height: 40px; flex: none; display: grid; place-items: center; border-radius: 50%; border: 2px solid var(--kal-akzent); font-weight: 800; }
 .kal-agtag.is-heute .kal-agnr { background: var(--kal-akzent-dunkel); border-color: var(--kal-akzent-dunkel); color: #fff; }
 .kal-agtag .kal-kurs dl { grid-template-columns: 1fr 1fr; }
+.kal-agtag .kal-kurs dl div:nth-child(5) { grid-column: 1 / -1; } /* Veranstalter: ganze Breite, sonst bricht „(haftungsbeschränkt)“ mitten im Wort */
 .kal-agtag .kal-cta { flex: 1 1 100%; }
 
 @media (max-width: 699px) {

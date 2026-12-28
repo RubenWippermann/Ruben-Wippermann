@@ -326,7 +326,7 @@
     if (!hat) { if (el) el.hidden = true; return; }
     if (!el) { el = document.createElement('div'); el.className = 'kal-recht'; this.body.parentNode.insertBefore(el, this.body); }
     el.hidden = false;
-    el.innerHTML = '<p><strong>Veranstalter:</strong> BWW UG (haftungsbeschränkt), Worbiser Straße 2, 37115 Duderstadt. ' +
+    el.innerHTML = '<p><strong>Veranstalter:</strong> BWW\u00a0UG\u00a0(haftungsbeschränkt), Worbiser Straße 2, 37115 Duderstadt. ' +
       '<a href="' + BWW + '/impressum/" target="_blank" rel="noopener">Impressum des Veranstalters</a>. Es gelten die ' +
       '<a href="' + BWW + '/agb/" target="_blank" rel="noopener">AGB</a> und die ' +
       '<a href="' + BWW + '/widerruf/" target="_blank" rel="noopener">Widerrufsbelehrung</a> des Veranstalters. ' +
@@ -356,7 +356,7 @@
         '<div><dt>Uhrzeit</dt><dd>' + zeit + '</dd></div>' +
         (ort ? '<div><dt>Ort</dt><dd>' + esc(ort) + '</dd></div>' : '') +
         '<div><dt>Preis</dt><dd>' + preisText(k.preis) + '</dd></div>' +
-        (this.zeigeVeranstalter && k._veranstalter ? '<div><dt>Veranstalter</dt><dd>' + esc(k._veranstalter) + '</dd></div>' : '') +
+        (this.zeigeVeranstalter && k._veranstalter ? '<div><dt>Veranstalter</dt><dd>' + esc(k._veranstalter.replace(/ (?=UG|\()/g, '\u00a0')) + '</dd></div>' : '') +
       '</dl><div class="kal-aktion">' + aktion + '</div></article>';
   };
 
