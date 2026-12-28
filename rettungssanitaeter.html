@@ -24,12 +24,37 @@
 <meta name="twitter:image" content="https://www.ruben-wippermann.de/assets/og-wippermann.jpg">
 <script type="application/ld+json" data-seo="breadcrumb">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://www.ruben-wippermann.de/"},{"@type":"ListItem","position":2,"name":"Rettungssanitäter","item":"https://www.ruben-wippermann.de/rettungssanitaeter.html"}]}</script>
 <link rel="icon" type="image/png" href="assets/favicon-180.png">
-<link rel="stylesheet" href="rw-fx.css">
+<link rel="preload" href="/schrift/lora-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/auftritt.css">
 <script type="application/ld+json">
 { "@context":"https://schema.org","@type":"Service","name":"Sanitätsdienst / Rettungssanitäter","serviceType":"Sanitätsdienst / Rettungssanitäter","provider":{"@type":"Person","@id": "https://www.ruben-wippermann.de/#ruben",
     "name":"Ruben Wippermann"},"areaServed":"DE" }
 </script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://www.ruben-wippermann.de/rettungssanitaeter.html","name":"Rettungssanitäter","dateModified":"2026-11-17","inLanguage":"de","author":{"@id":"https://www.ruben-wippermann.de/#ruben"},"about":{"@id":"https://www.ruben-wippermann.de/#ruben"}}</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Wie läuft eine Anfrage für einen Sanitätsdienst ab?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Die Anfrage für einen Sanitätsdienst geht über das Formular auf der Seite Rettungssanitäter. Angegeben werden Name oder Organisation, E-Mail, Datum oder Zeitraum, Ort und eine Nachricht. Ruben Wippermann meldet sich danach zeitnah, so steht es in der Bestätigung des Formulars. Preise nennt die Seite nicht, sie sind nicht Teil der Website."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Für welche Veranstaltungen und welche Orte ist Ruben Wippermann als Rettungssanitäter buchbar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ruben Wippermann sichert Veranstaltungen unterschiedlicher Größe sanitätsdienstlich ab und begleitet Kurse und Termine medizinisch. Er ist als Rettungssanitäter bundesweit im Einsatz und hat Erfahrung auf MTD, KTW, RTW, NEF und ITW. Ob ein bestimmter Termin möglich ist, klärt die Anfrage über das Formular auf der Seite Rettungssanitäter."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -38,33 +63,33 @@
   <a class="brand" href="/"><picture><source type="image/webp" srcset="assets/wippermann-wappen.webp"><img class="brand__logo" src="assets/wippermann-wappen.png" alt="Wippermann" width="505" height="260"></picture><span class="brand__name">Ruben Wippermann<small>Unternehmer · Lehrbeauftragter</small></span></a>
   <nav class="nav__links" id="menu" aria-label="Hauptnavigation">
     <a href="unternehmen.html">Unternehmen</a><a href="angebote.html">Angebote</a><a href="rettungssanitaeter.html" aria-current="page">Rettungssanitäter</a><a href="ruben-erleben.html">Ruben erleben</a>
-      <a href="presse.html">Presse</a><a href="shop.html">Shop</a><a href="kontakt.html" class="btn btn--primary nav__cta">Kontakt</a>
+      <a href="presse.html">Presse</a><a href="shop.html">Shop</a><a href="kontakt.html" class="btn nav__cta">Kontakt</a>
   </nav>
-  <button class="nav__toggle" aria-label="Menü" aria-controls="menu" aria-expanded="false" onclick="var m=document.getElementById('menu');var o=m.classList.toggle('is-open');this.setAttribute('aria-expanded',o)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <button class="nav__toggle" aria-controls="menu" aria-expanded="false" onclick="var m=document.getElementById('menu');var o=m.classList.toggle('is-open');this.setAttribute('aria-expanded',o)">Menü</button>
 </div></header>
 
 <main id="main-content">
-<section class="subhero"><div class="container">
+<section class="subhero subhero--illu"><div class="container"><div>
   <div class="subhero__crumb"><a href="/">Start</a> › Rettungssanitäter</div>
   <h1>Rettungssanitäter buchen – Sanitätsdienst</h1>
   <p>Für deine Veranstaltung oder deinen Kurs: Ruben Wippermann sichert als Rettungssanitäter sanitätsdienstlich ab und begleitet medizinisch. Die Anfrage sendest du unten im Formular.</p>
   <p class="subhero__stand">Stand: <time datetime="2026-11-17">17.11.2026</time> · Ruben Wippermann</p>
-</div></section>
+</div><div class="illu"><img src="assets/illu/sanitaetsdienst.webp" alt="" width="1200" height="896" decoding="async"></div></div></section>
 
   <section><div class="container">
     <div class="offer offer--nomedia">
       <div class="offer__body">
-        <h2 style="margin-top:0">Einsatzbereiche</h2>
+        <h2>Einsatzbereiche</h2>
         <ul class="offer__list">
-          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Sanitätsdienstliche Absicherung von Veranstaltungen unterschiedlicher Größe</span></li>
-          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Medizinische Begleitung von Kursen und Terminen</span></li>
-          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Rettungssanitäter – bundesweit im Einsatz, Erfahrung auf MTD, KTW, RTW, NEF und ITW</span></li>
+          <li><span>Sanitätsdienstliche Absicherung von Veranstaltungen unterschiedlicher Größe</span></li>
+          <li><span>Medizinische Begleitung von Kursen und Terminen</span></li>
+          <li><span>Rettungssanitäter – bundesweit im Einsatz, Erfahrung auf MTD, KTW, RTW, NEF und ITW</span></li>
         </ul>
       </div>
     </div>
 
-    <form method="post" class="form" style="margin-top:26px" aria-label="Anfrage Rettungssanitäter">
-      <p style="margin:0 0 4px;font-weight:650">Sanitätsdienst anfragen</p>
+    <div class="seitlich" style="margin-top:56px"><h2>Sanitätsdienst anfragen</h2><div><form method="post" class="form" aria-label="Anfrage Rettungssanitäter">
+      
       <div class="grid grid--2">
         <div><label for="rs-name">Name / Organisation</label><input id="rs-name" name="name" type="text" autocomplete="name"></div>
         <div><label for="rs-email">E-Mail</label><input id="rs-email" name="email" type="email" autocomplete="email" required></div>
@@ -75,11 +100,12 @@
       </div>
       <div><label for="rs-msg">Nachricht</label><textarea id="rs-msg" name="message"></textarea></div>
       <div class="hp" aria-hidden="true"><label>Bitte frei lassen<input name="website" tabindex="-1" autocomplete="off"></label><input name="hp_zusatz" tabindex="-1" autocomplete="off" aria-hidden="true"></div>
-      <button class="btn btn--primary" type="submit">Anfrage senden</button>
+      <button class="btn" type="submit">Anfrage senden</button>
       <p class="form__hinweis">Wir verwenden deine Angaben nur, um deine Anfrage zu beantworten (Art. 6 Abs. 1 lit. b, f DSGVO). Mehr dazu in der <a href="datenschutz.html" target="_blank" rel="noopener">Datenschutzerklärung</a>.</p>
-    </form>
+    </form></div></div>
 <noscript><p>Ohne JavaScript kann das Formular nicht gesendet werden. Bitte schreib an <a href="mailto:kontakt@ruben-wippermann.de">kontakt@ruben-wippermann.de</a> oder ruf an: <a href="tel:+4915161264847">0151 61264847</a>.</p></noscript>
   </div></section>
+<section aria-labelledby="fragen-title"><div class="container spalte"><div class="links"><h2 id="fragen-title">Häufige Fragen</h2></div><div class="rechts"><details><summary><h3>Wie läuft eine Anfrage für einen Sanitätsdienst ab?</h3></summary><p>Die Anfrage für einen Sanitätsdienst geht über das Formular auf der Seite Rettungssanitäter. Angegeben werden Name oder Organisation, E-Mail, Datum oder Zeitraum, Ort und eine Nachricht. Ruben Wippermann meldet sich danach zeitnah, so steht es in der Bestätigung des Formulars. Preise nennt die Seite nicht, sie sind nicht Teil der Website.</p></details><details><summary><h3>Für welche Veranstaltungen und welche Orte ist Ruben Wippermann als Rettungssanitäter buchbar?</h3></summary><p>Ruben Wippermann sichert Veranstaltungen unterschiedlicher Größe sanitätsdienstlich ab und begleitet Kurse und Termine medizinisch. Er ist als Rettungssanitäter bundesweit im Einsatz und hat Erfahrung auf MTD, KTW, RTW, NEF und ITW. Ob ein bestimmter Termin möglich ist, klärt die Anfrage über das Formular auf der Seite Rettungssanitäter.</p></details><p class="quelle">Quelle: Angaben auf dieser Website (Seiten Rettungssanitäter, Unternehmen, Beratung, Presse, Kontakt, Shop), Stand 03.12.2026.</p></div></div></section>
 </main>
 <script src="assets/spamschutz.js" defer></script>
 <script src="assets/forms.js" defer></script>

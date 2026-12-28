@@ -24,8 +24,25 @@
 <meta name="twitter:image" content="https://www.ruben-wippermann.de/assets/og-wippermann.jpg">
 <script type="application/ld+json" data-seo="breadcrumb">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://www.ruben-wippermann.de/"},{"@type":"ListItem","position":2,"name":"Beratung","item":"https://www.ruben-wippermann.de/beratung.html"}]}</script>
 <link rel="icon" type="image/png" href="assets/favicon-180.png">
-<link rel="stylesheet" href="rw-fx.css">
+<link rel="preload" href="/schrift/lora-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/auftritt.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://www.ruben-wippermann.de/beratung.html","name":"Experten-Beratung","dateModified":"2026-10-31","inLanguage":"de","author":{"@id":"https://www.ruben-wippermann.de/#ruben"},"about":{"@id":"https://www.ruben-wippermann.de/#ruben"}}</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Was umfasst die Experten-Beratung?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Die Experten-Beratung richtet sich an Unternehmen, Schulen, Organisationen sowie Gründerinnen und Gründer. Sie behandelt Erste Hilfe und betriebliche Ersthelfer-Konzepte, den Aufbau von Ausbildungs- und Sanitätsstrukturen und die Existenzgründung. Grundlage ist die Erfahrung von Ruben Wippermann aus Ausbildung, Sanitätsdienst und Unternehmertum. Die Anfrage läuft über das Formular auf der Seite Beratung."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -34,9 +51,9 @@
   <a class="brand" href="/"><picture><source type="image/webp" srcset="assets/wippermann-wappen.webp"><img class="brand__logo" src="assets/wippermann-wappen.png" alt="Wippermann" width="505" height="260"></picture><span class="brand__name">Ruben Wippermann<small>Unternehmer · Lehrbeauftragter</small></span></a>
   <nav class="nav__links" id="menu" aria-label="Hauptnavigation">
     <a href="unternehmen.html">Unternehmen</a><a href="angebote.html">Angebote</a><a href="rettungssanitaeter.html">Rettungssanitäter</a><a href="ruben-erleben.html">Ruben erleben</a>
-      <a href="presse.html">Presse</a><a href="shop.html">Shop</a><a href="kontakt.html" class="btn btn--primary nav__cta">Kontakt</a>
+      <a href="presse.html">Presse</a><a href="shop.html">Shop</a><a href="kontakt.html" class="btn nav__cta">Kontakt</a>
   </nav>
-  <button class="nav__toggle" aria-label="Menü" aria-controls="menu" aria-expanded="false" onclick="var m=document.getElementById('menu');var o=m.classList.toggle('is-open');this.setAttribute('aria-expanded',o)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <button class="nav__toggle" aria-controls="menu" aria-expanded="false" onclick="var m=document.getElementById('menu');var o=m.classList.toggle('is-open');this.setAttribute('aria-expanded',o)">Menü</button>
 </div></header>
 
 <main id="main-content">
@@ -50,25 +67,25 @@
   <section><div class="container">
     <div class="offer offer--nomedia">
       <div class="offer__body">
-        <h2 style="margin-top:0">Beratungsangebot</h2>
+        <h2>Beratungsangebot</h2>
         <p style="color:var(--muted);margin-top:0">Beratung zu Erster Hilfe, zum Aufbau von Ausbildungs- und Sanitätsstrukturen und zur Existenzgründung – für Unternehmen, Schulen und Organisationen.</p>
         <ul class="offer__list">
-          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Erste Hilfe &amp; betriebliche Ersthelfer-Konzepte</span></li>
-          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Aufbau von Ausbildungs- und Sanitätsstrukturen</span></li>
-          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Existenzgründung &amp; Organisation</span></li>
+          <li><span>Erste Hilfe &amp; betriebliche Ersthelfer-Konzepte</span></li>
+          <li><span>Aufbau von Ausbildungs- und Sanitätsstrukturen</span></li>
+          <li><span>Existenzgründung &amp; Organisation</span></li>
         </ul>
-        <a href="kontakt.html" class="btn btn--primary" style="margin-top:16px">Beratung anfragen</a>
+        <a href="kontakt.html" class="btn" style="margin-top:16px">Beratung anfragen</a>
         <p style="margin:14px 0 0"><a class="more" href="gruendung.html">Gründung und Anerkennung</a></p>
       </div>
     </div>
   </div></section>
+<section aria-labelledby="fragen-title"><div class="container spalte"><div class="links"><h2 id="fragen-title">Häufige Fragen</h2></div><div class="rechts"><details><summary><h3>Was umfasst die Experten-Beratung?</h3></summary><p>Die Experten-Beratung richtet sich an Unternehmen, Schulen, Organisationen sowie Gründerinnen und Gründer. Sie behandelt Erste Hilfe und betriebliche Ersthelfer-Konzepte, den Aufbau von Ausbildungs- und Sanitätsstrukturen und die Existenzgründung. Grundlage ist die Erfahrung von Ruben Wippermann aus Ausbildung, Sanitätsdienst und Unternehmertum. Die Anfrage läuft über das Formular auf der Seite Beratung.</p></details><p class="quelle">Quelle: Angaben auf dieser Website (Seiten Rettungssanitäter, Unternehmen, Beratung, Presse, Kontakt, Shop), Stand 03.12.2026.</p></div></div></section>
 </main>
 
 <footer class="footer"><div class="container">
   <p class="footer__ki" style="font-size:var(--fs-text);margin:0 0 12px">Illustrationen und Animationen auf dieser Website sind mit KI-Unterstützung erstellt.</p>
   <div class="footer__bottom" style="border:0;padding-top:0"><span>© 2026 Ruben Wippermann · Duderstadt</span><span><a href="/">Start</a> · <a href="ueber-ruben.html">Über Ruben</a> · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="barrierefreiheit.html">Barrierefreiheit</a> · <a href="agb.html">AGB</a> · <a href="widerruf.html">Widerruf</a> · <a href="https://software-wippermann.de/widerruf?org=ruben-wippermann#vertrag-widerrufen" data-widerruf-online="ruben" target="_blank" rel="noopener">Vertrag widerrufen</a></span></div>
 </div></footer>
-<script src="assets/cta.js" defer></script>
 <script src="assets/site-links.js" defer></script>
 <script src="/assets/menu-esc.js" defer></script></body>
 </html>

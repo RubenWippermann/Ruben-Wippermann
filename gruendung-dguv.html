@@ -24,7 +24,8 @@
 <meta name="twitter:image" content="https://www.ruben-wippermann.de/assets/og-wippermann.jpg">
 <script type="application/ld+json" data-seo="breadcrumb">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://www.ruben-wippermann.de/"},{"@type":"ListItem","position":2,"name":"Gründung","item":"https://www.ruben-wippermann.de/gruendung.html"},{"@type":"ListItem","position":3,"name":"DGUV-Bezug","item":"https://www.ruben-wippermann.de/gruendung-dguv.html"}]}</script>
 <link rel="icon" type="image/png" href="assets/favicon-180.png">
-<link rel="stylesheet" href="rw-fx.css">
+<link rel="preload" href="/schrift/lora-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/auftritt.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://www.ruben-wippermann.de/gruendung-dguv.html","name":"DGUV-Bezug der Ermächtigung","dateModified":"2026-12-21","inLanguage":"de","author":{"@id":"https://www.ruben-wippermann.de/#ruben"},"about":{"@id":"https://www.ruben-wippermann.de/#ruben"}}</script>
 </head>
 <body>
@@ -34,9 +35,9 @@
   <a class="brand" href="/"><picture><source type="image/webp" srcset="assets/wippermann-wappen.webp"><img class="brand__logo" src="assets/wippermann-wappen.png" alt="Wippermann" width="505" height="260"></picture><span class="brand__name">Ruben Wippermann<small>Unternehmer · Lehrbeauftragter</small></span></a>
   <nav class="nav__links" id="menu" aria-label="Hauptnavigation">
     <a href="unternehmen.html">Unternehmen</a><a href="angebote.html">Angebote</a><a href="rettungssanitaeter.html">Rettungssanitäter</a><a href="ruben-erleben.html">Ruben erleben</a>
-      <a href="presse.html">Presse</a><a href="shop.html">Shop</a><a href="kontakt.html" class="btn btn--primary nav__cta">Kontakt</a>
+      <a href="presse.html">Presse</a><a href="shop.html">Shop</a><a href="kontakt.html" class="btn nav__cta">Kontakt</a>
   </nav>
-  <button class="nav__toggle" aria-label="Menü" aria-controls="menu" aria-expanded="false" onclick="var m=document.getElementById('menu');var o=m.classList.toggle('is-open');this.setAttribute('aria-expanded',o)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <button class="nav__toggle" aria-controls="menu" aria-expanded="false" onclick="var m=document.getElementById('menu');var o=m.classList.toggle('is-open');this.setAttribute('aria-expanded',o)">Menü</button>
 </div></header>
 
 <main id="main-content">
@@ -50,12 +51,12 @@
   <section><div class="container">
     <div class="offer offer--nomedia">
       <div class="offer__body">
-        <h2 style="margin-top:0">Rechtsgrundlage und Zuständigkeit</h2>
+        <h2>Rechtsgrundlage und Zuständigkeit</h2>
         
         <ul class="offer__list">
-          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Den Unfallversicherungsträgern obliegt es nach § 23 Abs. 1 SGB VII, für die Aus- und Fortbildung in der Ersten Hilfe zu sorgen. Sie ermächtigen Stellen für die Aus- und Fortbildung betrieblicher Ersthelfer und übernehmen die entsprechenden Lehrgangsgebühren (§ 23 Abs. 2 SGB VII).<!-- Q: D1 Abschnitt 1 --></span></li>
-          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Als Ersthelfende darf der Unternehmer nach § 26 Abs. 2 der DGUV Vorschrift 1 „Grundsätze der Prävention“ nur Personen einsetzen, die bei einer ermächtigten Stelle ausgebildet wurden.<!-- Q: D1 Abschnitt 1 --></span></li>
-          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Ziel des Ermächtigungsverfahrens ist, die Qualität und die Einheitlichkeit der Aus- und Fortbildung sicherzustellen.<!-- Q: D1 Abschnitt 1 --></span></li>
+          <li><span>Den Unfallversicherungsträgern obliegt es nach § 23 Abs. 1 SGB VII, für die Aus- und Fortbildung in der Ersten Hilfe zu sorgen. Sie ermächtigen Stellen für die Aus- und Fortbildung betrieblicher Ersthelfer und übernehmen die entsprechenden Lehrgangsgebühren (§ 23 Abs. 2 SGB VII).<!-- Q: D1 Abschnitt 1 --></span></li>
+          <li><span>Als Ersthelfende darf der Unternehmer nach § 26 Abs. 2 der DGUV Vorschrift 1 „Grundsätze der Prävention“ nur Personen einsetzen, die bei einer ermächtigten Stelle ausgebildet wurden.<!-- Q: D1 Abschnitt 1 --></span></li>
+          <li><span>Ziel des Ermächtigungsverfahrens ist, die Qualität und die Einheitlichkeit der Aus- und Fortbildung sicherzustellen.<!-- Q: D1 Abschnitt 1 --></span></li>
         </ul>
         <p style="color:var(--muted);font-size:var(--fs-text);margin:14px 0 0">Quelle: DGUV Grundsatz 304-001 (Ausgabe März 2019), Abschnitt 1</p>
       </div>
@@ -63,12 +64,12 @@
   </div></section>  <section><div class="container">
     <div class="offer offer--nomedia">
       <div class="offer__body">
-        <h2 style="margin-top:0">Lehrgänge nach DGUV Grundsatz 304-001</h2>
+        <h2>Lehrgänge nach DGUV Grundsatz 304-001</h2>
         
         <ul class="offer__list">
-          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Ausbildung, Fortbildung und die Erste-Hilfe-Schulung für Bildungs- und Betreuungseinrichtungen für Kinder umfassen jeweils mindestens 9 Unterrichtseinheiten; eine Unterrichtseinheit dauert 45 Minuten.<!-- Q: D1 Abschnitt 1 --></span></li>
-          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Jede Teilnehmerin und jeder Teilnehmer bekommt eine Informationsschrift über die Lehrinhalte, die mindestens der DGUV Information 204-007 „Handbuch zur Ersten Hilfe“ entspricht.<!-- Q: D1 2.4.4 --></span></li>
-          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Die Teilnahmebescheinigung darf nur erteilt werden, wenn die Lehrkraft die Überzeugung gewonnen hat, dass der Teilnehmer nach regelmäßigem Besuch die erforderlichen Kenntnisse und Fähigkeiten besitzt. Sie kann einen Passus zur Gleichwertigkeit mit der Schulung nach § 19 FeV enthalten.<!-- Q: D1 2.4.5 --></span></li>
+          <li><span>Ausbildung, Fortbildung und die Erste-Hilfe-Schulung für Bildungs- und Betreuungseinrichtungen für Kinder umfassen jeweils mindestens 9 Unterrichtseinheiten; eine Unterrichtseinheit dauert 45 Minuten.<!-- Q: D1 Abschnitt 1 --></span></li>
+          <li><span>Jede Teilnehmerin und jeder Teilnehmer bekommt eine Informationsschrift über die Lehrinhalte, die mindestens der DGUV Information 204-007 „Handbuch zur Ersten Hilfe“ entspricht.<!-- Q: D1 2.4.4 --></span></li>
+          <li><span>Die Teilnahmebescheinigung darf nur erteilt werden, wenn die Lehrkraft die Überzeugung gewonnen hat, dass der Teilnehmer nach regelmäßigem Besuch die erforderlichen Kenntnisse und Fähigkeiten besitzt. Sie kann einen Passus zur Gleichwertigkeit mit der Schulung nach § 19 FeV enthalten.<!-- Q: D1 2.4.5 --></span></li>
         </ul>
         <p style="color:var(--muted);font-size:var(--fs-text);margin:14px 0 0">Quelle: DGUV Grundsatz 304-001 (Ausgabe März 2019), Abschnitte 1, 2.4.4 und 2.4.5</p>
       </div>
@@ -76,13 +77,13 @@
   </div></section>  <section><div class="container">
     <div class="offer offer--nomedia">
       <div class="offer__body">
-        <h2 style="margin-top:0">Stellen für die Ausbildung von Lehrkräften (DGUV Grundsatz 304-003)</h2>
+        <h2>Stellen für die Ausbildung von Lehrkräften (DGUV Grundsatz 304-003)</h2>
         <p style="color:var(--muted);margin-top:0">Der DGUV Grundsatz 304-003 „Aus- und Fortbildung von Lehrkräften in der Ersten Hilfe und für den betrieblichen Sanitätsdienst (Multiplikatorenstellen)“, Ausgabe April 2022, regelt die Eignung von Stellen, die Lehrkräfte aus- und fortbilden:</p>
         <ul class="offer__list">
-          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Stellen müssen ihre Eignung in personeller, sachlicher und organisatorischer Hinsicht nachweisen. Der Antrag ist beim zuständigen Unfallversicherungsträger einzureichen.<!-- Q: D3 Abschnitt 1, 2.1.1 --></span></li>
-          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Der Ausbildungslehrgang für Lehrkräfte umfasst mindestens 56 Unterrichtseinheiten (Themenbereich I: 24, Themenbereich II: 32). Die Fortbildung umfasst mindestens 16 Unterrichtseinheiten (8 medizinisch-fachlich, 8 pädagogisch).<!-- Q: D3 2.4.3 --></span></li>
-          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>An einem Lehrgang nehmen mindestens 8 und höchstens 20 Personen teil. Es ist zu gewährleisten, dass jährlich mindestens 50 Lehrkräfte aus- oder fortgebildet werden.<!-- Q: D3 2.4.1, 2.4.2 --></span></li>
-          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Die Aufzeichnungen sind fünf Jahre aufzubewahren und auf Anforderung dem Unfallversicherungsträger vorzulegen.<!-- Q: D3 2.4.6 --></span></li>
+          <li><span>Stellen müssen ihre Eignung in personeller, sachlicher und organisatorischer Hinsicht nachweisen. Der Antrag ist beim zuständigen Unfallversicherungsträger einzureichen.<!-- Q: D3 Abschnitt 1, 2.1.1 --></span></li>
+          <li><span>Der Ausbildungslehrgang für Lehrkräfte umfasst mindestens 56 Unterrichtseinheiten (Themenbereich I: 24, Themenbereich II: 32). Die Fortbildung umfasst mindestens 16 Unterrichtseinheiten (8 medizinisch-fachlich, 8 pädagogisch).<!-- Q: D3 2.4.3 --></span></li>
+          <li><span>An einem Lehrgang nehmen mindestens 8 und höchstens 20 Personen teil. Es ist zu gewährleisten, dass jährlich mindestens 50 Lehrkräfte aus- oder fortgebildet werden.<!-- Q: D3 2.4.1, 2.4.2 --></span></li>
+          <li><span>Die Aufzeichnungen sind fünf Jahre aufzubewahren und auf Anforderung dem Unfallversicherungsträger vorzulegen.<!-- Q: D3 2.4.6 --></span></li>
         </ul>
         <p style="color:var(--muted);font-size:var(--fs-text);margin:14px 0 0">Quelle: DGUV Grundsatz 304-003 (Ausgabe April 2022), Abschnitte 1, 2.1.1 und 2.4</p>
       </div>
@@ -96,8 +97,8 @@
       <h2>Dein Vorhaben besprechen</h2>
       <p>Schildere kurz, was du vorhast. Die Anfrage geht an Ruben Wippermann.</p>
       <div class="cta__actions">
-        <a class="btn btn--light" href="gruendung-anfrage.html">Anfrage zur Gründungsberatung</a>
-        <a class="btn btn--light" href="gruendung-faq.html">Häufige Fragen</a>
+        <a class="btn" href="gruendung-anfrage.html">Anfrage zur Gründungsberatung</a>
+        <a class="btn" href="gruendung-faq.html">Häufige Fragen</a>
       </div>
     </div>
   </div></section>
@@ -108,7 +109,6 @@
   <p class="footer__ki" style="font-size:var(--fs-text);margin:0 0 12px">Illustrationen und Animationen auf dieser Website sind mit KI-Unterstützung erstellt.</p>
   <div class="footer__bottom" style="border:0;padding-top:0"><span>© 2026 Ruben Wippermann · Duderstadt</span><span><a href="/">Start</a> · <a href="ueber-ruben.html">Über Ruben</a> · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="barrierefreiheit.html">Barrierefreiheit</a> · <a href="agb.html">AGB</a> · <a href="widerruf.html">Widerruf</a> · <a href="https://software-wippermann.de/widerruf?org=ruben-wippermann#vertrag-widerrufen" data-widerruf-online="ruben" target="_blank" rel="noopener">Vertrag widerrufen</a></span></div>
 </div></footer>
-<script src="assets/cta.js" defer></script>
 <script src="assets/site-links.js" defer></script>
 <script src="/assets/menu-esc.js" defer></script></body>
 </html>

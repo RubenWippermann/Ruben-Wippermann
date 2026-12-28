@@ -23,7 +23,8 @@
 <meta name="twitter:description" content="Ruben Wippermann live erleben: offene Erste-Hilfe-, Brandschutz- und Sanitätskurse seiner Unternehmen im Monatskalender, direkt beim Veranstalter buchbar.">
 <meta name="twitter:image" content="https://www.ruben-wippermann.de/assets/og-wippermann.jpg">
 <link rel="icon" type="image/png" href="assets/favicon-180.png">
-<link rel="stylesheet" href="rw-base.css">
+<link rel="preload" href="/schrift/lora-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/auftritt.css">
 </head>
 <body>
 
@@ -31,15 +32,15 @@
 <header class="nav"><div class="container nav__inner">
   <a class="brand" href="/"><picture><source type="image/webp" srcset="assets/wippermann-wappen.webp"><img class="brand__logo" src="assets/wippermann-wappen.png" alt="Wippermann" width="505" height="260"></picture><span class="brand__name">Ruben Wippermann<small>Unternehmer · Lehrbeauftragter</small></span></a>
   <nav class="nav__links" id="menu" aria-label="Hauptnavigation">
-    <a href="unternehmen.html">Unternehmen</a><a href="angebote.html">Angebote</a><a href="rettungssanitaeter.html">Rettungssanitäter</a><a href="ruben-erleben.html" aria-current="page">Ruben erleben</a><a href="presse.html">Presse</a><a href="shop.html">Shop</a><a href="kontakt.html" class="btn btn--primary nav__cta">Kontakt</a>
+    <a href="unternehmen.html">Unternehmen</a><a href="angebote.html">Angebote</a><a href="rettungssanitaeter.html">Rettungssanitäter</a><a href="ruben-erleben.html" aria-current="page">Ruben erleben</a><a href="presse.html">Presse</a><a href="shop.html">Shop</a><a href="kontakt.html" class="btn nav__cta">Kontakt</a>
   </nav>
-  <button class="nav__toggle" aria-label="Menü" aria-controls="menu" aria-expanded="false" onclick="var m=document.getElementById('menu');var o=m.classList.toggle('is-open');this.setAttribute('aria-expanded',o)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <button class="nav__toggle" aria-controls="menu" aria-expanded="false" onclick="var m=document.getElementById('menu');var o=m.classList.toggle('is-open');this.setAttribute('aria-expanded',o)">Menü</button>
 </div></header>
 
 <link rel="stylesheet" href="assets/kalender.css">
 <main id="main-content">
   <section><div class="container">
-    <div class="section__head"><span class="section__eyebrow">Ruben erleben</span><h1>Kurse und Termine im Kalender</h1></div>
+    <div class="section__head"><h1>Kurse und Termine im Kalender</h1></div>
     <p style="color:var(--ink-soft);max-width:64ch">Hier stehen die offenen Kurse der Anbieter, mit denen mein Name in Verbindung steht. Tag anklicken, Kurs auswählen und direkt anmelden – die Buchung läuft immer über den Anbieter, der den Kurs veranstaltet.</p>
     <div class="kal kal-ruben" data-kalender data-veranstalter data-api="https://software-wippermann.de" data-orgs="bww,personal-paramedic" data-quelle="ruben-wippermann" data-liste="https://www.multiplikatorenstelle.de/kurse/#live-termine" style="margin-top:28px">
       <noscript><p>Der Kalender braucht JavaScript. Alle Termine stehen auch in der <a href="https://www.multiplikatorenstelle.de/kurse/#live-termine">Terminliste</a>.</p></noscript>
@@ -51,7 +52,6 @@
   <p class="footer__ki" style="font-size:var(--fs-text);margin:0 0 12px">Illustrationen und Animationen auf dieser Website sind mit KI-Unterstützung erstellt.</p>
   <div class="footer__bottom" style="border:0;padding-top:0"><span>© 2026 Ruben Wippermann · Duderstadt</span><span><a href="/">Start</a> · <a href="ueber-ruben.html">Über Ruben</a> · <a href="beratung.html">Beratung</a> · <a href="gruendung.html">Gründung</a> · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="barrierefreiheit.html">Barrierefreiheit</a> · <a href="agb.html">AGB</a> · <a href="widerruf.html">Widerruf</a> · <a href="https://software-wippermann.de/widerruf?org=ruben-wippermann#vertrag-widerrufen" data-widerruf-online="ruben" target="_blank" rel="noopener">Vertrag widerrufen</a> · <a href="https://software-wippermann.de/widerruf?org=bww#vertrag-widerrufen" data-widerruf-online="bww" target="_blank" rel="noopener">Vertrag widerrufen – Kurse der BWW</a></span></div>
 </div></footer>
-<script src="assets/cta.js" defer></script>
 <script src="assets/kalender.js" defer></script>
 
 <script src="assets/site-links.js" defer></script>

@@ -24,7 +24,8 @@
 <meta name="twitter:image" content="https://www.ruben-wippermann.de/assets/og-wippermann.jpg">
 <script type="application/ld+json" data-seo="breadcrumb">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://www.ruben-wippermann.de/"},{"@type":"ListItem","position":2,"name":"Gründung","item":"https://www.ruben-wippermann.de/gruendung.html"},{"@type":"ListItem","position":3,"name":"Fahrerlaubnis-Verordnung","item":"https://www.ruben-wippermann.de/gruendung-fev.html"}]}</script>
 <link rel="icon" type="image/png" href="assets/favicon-180.png">
-<link rel="stylesheet" href="rw-fx.css">
+<link rel="preload" href="/schrift/lora-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/auftritt.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://www.ruben-wippermann.de/gruendung-fev.html","name":"Fahrerlaubnis-Verordnung: Stellen und Anerkennung","dateModified":"2026-11-19","inLanguage":"de","author":{"@id":"https://www.ruben-wippermann.de/#ruben"},"about":{"@id":"https://www.ruben-wippermann.de/#ruben"}}</script>
 </head>
 <body>
@@ -34,9 +35,9 @@
   <a class="brand" href="/"><picture><source type="image/webp" srcset="assets/wippermann-wappen.webp"><img class="brand__logo" src="assets/wippermann-wappen.png" alt="Wippermann" width="505" height="260"></picture><span class="brand__name">Ruben Wippermann<small>Unternehmer · Lehrbeauftragter</small></span></a>
   <nav class="nav__links" id="menu" aria-label="Hauptnavigation">
     <a href="unternehmen.html">Unternehmen</a><a href="angebote.html">Angebote</a><a href="rettungssanitaeter.html">Rettungssanitäter</a><a href="ruben-erleben.html">Ruben erleben</a>
-      <a href="presse.html">Presse</a><a href="shop.html">Shop</a><a href="kontakt.html" class="btn btn--primary nav__cta">Kontakt</a>
+      <a href="presse.html">Presse</a><a href="shop.html">Shop</a><a href="kontakt.html" class="btn nav__cta">Kontakt</a>
   </nav>
-  <button class="nav__toggle" aria-label="Menü" aria-controls="menu" aria-expanded="false" onclick="var m=document.getElementById('menu');var o=m.classList.toggle('is-open');this.setAttribute('aria-expanded',o)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <button class="nav__toggle" aria-controls="menu" aria-expanded="false" onclick="var m=document.getElementById('menu');var o=m.classList.toggle('is-open');this.setAttribute('aria-expanded',o)">Menü</button>
 </div></header>
 
 <main id="main-content">
@@ -50,12 +51,12 @@
   <section><div class="container">
     <div class="offer offer--nomedia">
       <div class="offer__body">
-        <h2 style="margin-top:0">Schulung in Erster Hilfe für den Führerschein (§ 19 FeV)</h2>
+        <h2>Schulung in Erster Hilfe für den Führerschein (§ 19 FeV)</h2>
         
         <ul class="offer__list">
-          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Bewerber um eine Fahrerlaubnis müssen an einer Schulung in Erster Hilfe teilnehmen, die mindestens neun Unterrichtseinheiten zu je 45 Minuten umfasst.<!-- Q: F § 19 Abs. 1 --></span></li>
-          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Die Schulung vermittelt Wissen und Können durch theoretischen Unterricht und praktische Übungen. Teil der Schulung ist auch Grundwissen zur Organ- und Gewebespende.<!-- Q: F § 19 Abs. 1 --></span></li>
-          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Den Nachweis über die Teilnahme führt die Bescheinigung einer für solche Schulungen amtlich anerkannten Stelle oder eines Trägers der öffentlichen Verwaltung, insbesondere der Bundeswehr, der Polizei oder der Bundespolizei.<!-- Q: F § 19 Abs. 2 --></span></li>
+          <li><span>Bewerber um eine Fahrerlaubnis müssen an einer Schulung in Erster Hilfe teilnehmen, die mindestens neun Unterrichtseinheiten zu je 45 Minuten umfasst.<!-- Q: F § 19 Abs. 1 --></span></li>
+          <li><span>Die Schulung vermittelt Wissen und Können durch theoretischen Unterricht und praktische Übungen. Teil der Schulung ist auch Grundwissen zur Organ- und Gewebespende.<!-- Q: F § 19 Abs. 1 --></span></li>
+          <li><span>Den Nachweis über die Teilnahme führt die Bescheinigung einer für solche Schulungen amtlich anerkannten Stelle oder eines Trägers der öffentlichen Verwaltung, insbesondere der Bundeswehr, der Polizei oder der Bundespolizei.<!-- Q: F § 19 Abs. 2 --></span></li>
         </ul>
         <p style="color:var(--muted);font-size:var(--fs-text);margin:14px 0 0">Quelle: Fahrerlaubnis-Verordnung (FeV), § 19, abgerufen am 19.11.2026 auf gesetze-im-internet.de</p>
       </div>
@@ -63,13 +64,13 @@
   </div></section>  <section><div class="container">
     <div class="offer offer--nomedia">
       <div class="offer__body">
-        <h2 style="margin-top:0">Stellen und Anerkennung (§ 68 FeV)</h2>
+        <h2>Stellen und Anerkennung (§ 68 FeV)</h2>
         
         <ul class="offer__list">
-          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Stellen, die Schulungen in Erster Hilfe für den Erwerb einer Fahrerlaubnis durchführen, brauchen die amtliche Anerkennung der für das Fahrerlaubniswesen oder das Gesundheitswesen zuständigen obersten Landesbehörde oder der von ihr bestimmten oder nach Landesrecht zuständigen Stelle.<!-- Q: F § 68 Abs. 1 --></span></li>
-          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Ausgenommen sind Stellen, die ein Unfallversicherungsträger nach einer Unfallverhütungsvorschrift über Grundsätze der Prävention für die Ausbildung zur Ersten Hilfe ermächtigt hat und die vom Unfallversicherungsträger öffentlich bekannt gemacht sind.<!-- Q: F § 68 Abs. 1 --></span></li>
-          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Die Anerkennung ist zu erteilen, wenn keine Tatsachen vorliegen, die den Antragsteller oder das Ausbildungspersonal als unzuverlässig erscheinen lassen, die Befähigung des Ausbildungspersonals nachgewiesen ist und geeignete Ausbildungsräume sowie die notwendigen Lehrmittel für Theorie und Praxis zur Verfügung stehen.<!-- Q: F § 68 Abs. 2 --></span></li>
-          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Die Anerkennung kann befristet und mit Auflagen verbunden werden, etwa zur Fortbildung der mit der Schulung befassten Personen. Sie ist zu widerrufen, wenn eine Voraussetzung wegfällt oder die Schulungen wiederholt nicht ordnungsgemäß durchgeführt werden. Die Landesbehörde übt die Aufsicht aus.<!-- Q: F § 68 Abs. 2 --></span></li>
+          <li><span>Stellen, die Schulungen in Erster Hilfe für den Erwerb einer Fahrerlaubnis durchführen, brauchen die amtliche Anerkennung der für das Fahrerlaubniswesen oder das Gesundheitswesen zuständigen obersten Landesbehörde oder der von ihr bestimmten oder nach Landesrecht zuständigen Stelle.<!-- Q: F § 68 Abs. 1 --></span></li>
+          <li><span>Ausgenommen sind Stellen, die ein Unfallversicherungsträger nach einer Unfallverhütungsvorschrift über Grundsätze der Prävention für die Ausbildung zur Ersten Hilfe ermächtigt hat und die vom Unfallversicherungsträger öffentlich bekannt gemacht sind.<!-- Q: F § 68 Abs. 1 --></span></li>
+          <li><span>Die Anerkennung ist zu erteilen, wenn keine Tatsachen vorliegen, die den Antragsteller oder das Ausbildungspersonal als unzuverlässig erscheinen lassen, die Befähigung des Ausbildungspersonals nachgewiesen ist und geeignete Ausbildungsräume sowie die notwendigen Lehrmittel für Theorie und Praxis zur Verfügung stehen.<!-- Q: F § 68 Abs. 2 --></span></li>
+          <li><span>Die Anerkennung kann befristet und mit Auflagen verbunden werden, etwa zur Fortbildung der mit der Schulung befassten Personen. Sie ist zu widerrufen, wenn eine Voraussetzung wegfällt oder die Schulungen wiederholt nicht ordnungsgemäß durchgeführt werden. Die Landesbehörde übt die Aufsicht aus.<!-- Q: F § 68 Abs. 2 --></span></li>
         </ul>
         <p style="color:var(--muted);font-size:var(--fs-text);margin:14px 0 0">Quelle: Fahrerlaubnis-Verordnung (FeV), § 68, abgerufen am 19.11.2026 auf gesetze-im-internet.de</p>
       </div>
@@ -77,18 +78,18 @@
   </div></section>  <section><div class="container">
     <div class="offer offer--nomedia">
       <div class="offer__body">
-        <h2 style="margin-top:0">Gültigkeit der Bescheinigung</h2>
+        <h2>Gültigkeit der Bescheinigung</h2>
         
         <ul class="offer__list">
-          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Bescheinigungen über die Teilnahme an einer Ausbildung in Erster Hilfe gelten unbefristet bei einem Antrag auf Erteilung einer Fahrerlaubnis als Nachweis.<!-- Q: F § 76 Nr. 11a; § 21 Abs. 3 Nr. 5 --></span></li>
-          <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg><span>Eine Bescheinigung nach dem DGUV Grundsatz 304-001 kann einen Passus zur Gleichwertigkeit mit der Schulung nach § 19 FeV enthalten.<!-- Q: D1 2.4.5 --></span></li>
+          <li><span>Bescheinigungen über die Teilnahme an einer Ausbildung in Erster Hilfe gelten unbefristet bei einem Antrag auf Erteilung einer Fahrerlaubnis als Nachweis.<!-- Q: F § 76 Nr. 11a; § 21 Abs. 3 Nr. 5 --></span></li>
+          <li><span>Eine Bescheinigung nach dem DGUV Grundsatz 304-001 kann einen Passus zur Gleichwertigkeit mit der Schulung nach § 19 FeV enthalten.<!-- Q: D1 2.4.5 --></span></li>
         </ul>
         <p style="color:var(--muted);font-size:var(--fs-text);margin:14px 0 0">Quelle: FeV § 76 Nr. 11a und § 21 Abs. 3 Nr. 5; DGUV Grundsatz 304-001 (Ausgabe März 2019), Abschnitt 2.4.5</p>
       </div>
     </div>
   </div></section>  <section><div class="container">
     <div class="offer offer--nomedia"><div class="offer__body">
-      <h2 style="margin-top:0">Was hier nicht steht</h2>
+      <h2>Was hier nicht steht</h2>
       <p style="color:var(--muted);margin:0">Welche Landesbehörde zuständig ist, welche Unterlagen sie verlangt und wie lange ein Anerkennungsverfahren dauert, regelt die Fahrerlaubnis-Verordnung nicht; das richtet sich nach dem jeweiligen Landesrecht. Dazu macht diese Website keine Aussage.</p><!-- Q: F: Landesrecht, nicht in der FeV geregelt (offen-Datei Punkt 4) -->
     </div></div>
   </div></section>  <section><div class="container">
@@ -100,8 +101,8 @@
       <h2>Dein Vorhaben besprechen</h2>
       <p>Schildere kurz, was du vorhast. Die Anfrage geht an Ruben Wippermann.</p>
       <div class="cta__actions">
-        <a class="btn btn--light" href="gruendung-anfrage.html">Anfrage zur Gründungsberatung</a>
-        <a class="btn btn--light" href="gruendung-faq.html">Häufige Fragen</a>
+        <a class="btn" href="gruendung-anfrage.html">Anfrage zur Gründungsberatung</a>
+        <a class="btn" href="gruendung-faq.html">Häufige Fragen</a>
       </div>
     </div>
   </div></section>
@@ -112,7 +113,6 @@
   <p class="footer__ki" style="font-size:var(--fs-text);margin:0 0 12px">Illustrationen und Animationen auf dieser Website sind mit KI-Unterstützung erstellt.</p>
   <div class="footer__bottom" style="border:0;padding-top:0"><span>© 2026 Ruben Wippermann · Duderstadt</span><span><a href="/">Start</a> · <a href="ueber-ruben.html">Über Ruben</a> · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="barrierefreiheit.html">Barrierefreiheit</a> · <a href="agb.html">AGB</a> · <a href="widerruf.html">Widerruf</a> · <a href="https://software-wippermann.de/widerruf?org=ruben-wippermann#vertrag-widerrufen" data-widerruf-online="ruben" target="_blank" rel="noopener">Vertrag widerrufen</a></span></div>
 </div></footer>
-<script src="assets/cta.js" defer></script>
 <script src="assets/site-links.js" defer></script>
 <script src="/assets/menu-esc.js" defer></script></body>
 </html>
