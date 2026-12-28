@@ -34,22 +34,24 @@ def frei(a):
     g[-8:] |= hell[-8:]
     for x0, y0, x1, y1 in LUECKEN: g[y0:y1, x0:x1] |= a[y0:y1, x0:x1].min(-1) > 205
     rand = weiter(g, 5)
-    aus = np.dstack([a, np.where(g, 0, 255).astype(np.uint8)]); aus[g, :3] = 245  # ruhiger Grund unter der Transparenz: kleinere Dateien
+    aus = np.dstack([a, np.where(g, 0, 255).astype(np.uint8)])
     k = rand & ~g; f = a[k].astype(np.float32); al = np.clip((238 - f.min(-1)) / 70, 0, 1)[:, None]
     aus[k] = np.hstack([np.clip((f - (1 - al) * 245) / np.maximum(al, .05), 0, 255), al * 255])
-    return Image.fromarray(aus).resize((BR, HO), Image.LANCZOS)
+    bild = Image.fromarray(aus).resize((BR, HO), Image.LANCZOS)
+    b = np.array(bild); al = b[..., 3]; al[al < 12] = 0; al[al > 243] = 255; b[al == 0, :3] = 255  # ruhiger Grund unter der Transparenz: kleinere Dateien
+    return Image.fromarray(b)
 
 def main():
     with tempfile.TemporaryDirectory() as d:
         subprocess.run(["swiftc", "-O", "-o", f"{d}/alpha_mov", str(R / "tools/alpha_mov.swift")], check=True)
         ein = subprocess.Popen([FF, "-loglevel", "error", "-i", str(R / "media/kurs-film.mp4"), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
         webm = subprocess.Popen([FF, "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{BR}x{HO}", "-r", "24", "-i", "-", "-an", "-c:v", "libvpx-vp9", "-pix_fmt", "yuva420p",
-                                 "-crf", "46", "-b:v", "0", "-g", "240", "-deadline", "good", "-cpu-used", "2", "-row-mt", "1", "-auto-alt-ref", "0", str(R / "media/kurs-film.webm")], stdin=subprocess.PIPE)
+                                 "-crf", "48", "-b:v", "0", "-g", "240", "-deadline", "good", "-cpu-used", "2", "-row-mt", "1", "-auto-alt-ref", "0", str(R / "media/kurs-film.webm")], stdin=subprocess.PIPE)
         mov = subprocess.Popen([f"{d}/alpha_mov", str(BR), str(HO), "24", "280000", f"{d}/film.mov"], stdin=subprocess.PIPE)
         n = 0
         while len(b := ein.stdout.read(W * H * 3)) == W * H * 3:
             im = frei(np.frombuffer(b, np.uint8).reshape(H, W, 3))
-            if n == 0: im.save(R / "assets/illu/kurs-film-poster.webp", quality=80, method=6)
+            if n == 0: im.save(R / "assets/illu/kurs-film-poster.webp", quality=78, alpha_quality=60, method=6)
             for p in (webm, mov): p.stdin.write(im.tobytes())
             n += 1
         for p in (webm, mov):
