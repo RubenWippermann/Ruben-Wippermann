@@ -93,7 +93,7 @@
       }).then(function (data) {
         form.reset();
         var ticket = data.ticket_id ? " (Vorgang " + data.ticket_id + ")" : "";
-        setStatus(status, "Vielen Dank! Ihre Anfrage ist eingegangen" + ticket + ". Ich melde mich zeitnah.", "ok");
+        setStatus(status, "Vielen Dank! Deine Anfrage ist eingegangen" + ticket + ". Ich melde mich zeitnah.", "ok");
       }).catch(function (err) {
         if (err && err.message === "zeit") {
           if (window.RWSpam) window.RWSpam.neu(form);

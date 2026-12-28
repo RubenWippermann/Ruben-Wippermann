@@ -80,7 +80,7 @@
       }).then(function (data) {
         form.reset();
         var ticket = data.ticket_id ? " (Vorgang " + data.ticket_id + ")" : "";
-        setStatus(status, "Vielen Dank! Ihre Terminanfrage ist eingegangen" + ticket + ". Ich rufe zeitnah zurück." , "ok");
+        setStatus(status, "Vielen Dank! Deine Terminanfrage ist eingegangen" + ticket + ". Ich rufe zeitnah zurück." , "ok");
       }).catch(function (err) {
         if (err && err.message === "zeit") {
           if (window.RWSpam) window.RWSpam.neu(form);

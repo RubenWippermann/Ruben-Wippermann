@@ -153,6 +153,9 @@
       self.kurse.forEach(function (k) { k._kat = kategorie(k); });
       self.einsortieren();
       self.filterZeichnen();
+      // Frische Knoten: Filter und Pflichtangaben kommen darueber dazu, ein vorhandener Knoten wuerde dabei springen (CLS)
+      var neu = self.body.cloneNode(false); self.body.parentNode.replaceChild(neu, self.body); self.body = neu;
+      var legende = self.el.querySelector('.kal-legende'); legende.parentNode.replaceChild(legende.cloneNode(true), legende);
       self.body.setAttribute('aria-busy', 'false');
       self.zeichne(0);
     });
